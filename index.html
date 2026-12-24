@@ -63,7 +63,7 @@
         <div class="grid">
           <div class="cell"><h3>one identity</h3><p>Mailbox, login and file owner are the same object. Nothing to synchronise; leaving ends access everywhere in one step.</p></div>
           <div class="cell"><h3>one administration</h3><p>Users, groups, domains, roles and policies in one place – one interface, one API.</p></div>
-          <div class="cell"><h3>one operation</h3><p>One container image on Docker or Kubernetes. It needs PostgreSQL and S3-compatible storage – nothing else.</p></div>
+          <div class="cell"><h3>one operation</h3><p>One container image on Docker or Kubernetes. It needs PostgreSQL, and S3-compatible storage or a folder for mail and files – nothing else.</p></div>
           <div class="cell"><h3>everything included</h3><p>Single sign-on, provisioning, multi-tenancy, clustering: one edition, free for everyone. No telemetry.</p></div>
         </div>
       </div>
@@ -123,9 +123,9 @@ ditto -x -k &lt;file&gt; /Applications</code></pre>
             <dl class="specs"><div><dt>system</dt><dd>GTK 3, WebKitGTK 4.1</dd></div><div><dt>processor</dt><dd>x64 · arm64</dd></div></dl>
             <div class="get" data-get="linux-x64 linux-arm64"><span class="soon">build pending</span></div>
             <details><summary>how to open</summary>
-              <p>Unpack and start <b>kernoid</b> in the folder. It needs GTK 3, libsecret and WebKitGTK 4.1 – on Debian
+              <p>Unpack and start <b>kernoid</b> in the folder. It needs GTK 3, WebKitGTK 4.1 and Ayatana's AppIndicator – on Debian
                 and Ubuntu:</p>
-              <pre class="snippet"><code>sudo apt install libgtk-3-0 libsecret-1-0 libwebkit2gtk-4.1-0</code></pre>
+              <pre class="snippet"><code>sudo apt install libgtk-3-0 libwebkit2gtk-4.1-0 libayatana-appindicator3-1</code></pre>
             </details>
           </article>
           <article class="platform mobile">

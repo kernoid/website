@@ -1,36 +1,36 @@
 {
-  "version": "0.6.0",
-  "page": "https://github.com/kernoid/apps/releases/tag/v0.6.0",
+  "version": "0.10.0",
+  "page": "https://github.com/kernoid/apps/releases/tag/v0.10.0",
   "signed": false,
   "files": [
     {
-      "sha256": "f693095a671d411d715c58953320449f0796855edab9e9dd5338f81cf1196935",
-      "name": "kernoid-0.6.0-android.apk",
-      "url": "https://github.com/kernoid/apps/releases/download/v0.6.0/kernoid-0.6.0-android.apk",
+      "sha256": "dec0850cb762382ee152d8366493a8cb2fa09ca3262aaf80992b8cc02899f263",
+      "name": "kernoid-0.10.0-android.apk",
+      "url": "https://github.com/kernoid/apps/releases/download/v0.10.0/kernoid-0.10.0-android.apk",
       "platform": "android"
     },
     {
-      "sha256": "7ec55fdc832f9e17cf7188d0cbfb0dd4d243b51626b1709d3a12342e3cf69377",
-      "name": "kernoid-0.6.0-linux-arm64.tar.gz",
-      "url": "https://github.com/kernoid/apps/releases/download/v0.6.0/kernoid-0.6.0-linux-arm64.tar.gz",
+      "sha256": "313a1de6a096ebaa1fe479b2a714e248ceae2e5d5a8f8b0d421d845c91189aa9",
+      "name": "kernoid-0.10.0-linux-arm64.tar.gz",
+      "url": "https://github.com/kernoid/apps/releases/download/v0.10.0/kernoid-0.10.0-linux-arm64.tar.gz",
       "platform": "linux-arm64"
     },
     {
-      "sha256": "188323544d3064479c8bf0d08509c0aef0e5f4647075ac3c4eb81a99e9190f77",
-      "name": "kernoid-0.6.0-linux-x64.tar.gz",
-      "url": "https://github.com/kernoid/apps/releases/download/v0.6.0/kernoid-0.6.0-linux-x64.tar.gz",
+      "sha256": "d438a0d9e8864fd378d276b7ebc21c83ab05fb054d1d17aedc7e9150213604c7",
+      "name": "kernoid-0.10.0-linux-x64.tar.gz",
+      "url": "https://github.com/kernoid/apps/releases/download/v0.10.0/kernoid-0.10.0-linux-x64.tar.gz",
       "platform": "linux-x64"
     },
     {
-      "sha256": "5138d742d17b8b47bda272b00cc79c89835897fb90fafb2714756a689483b09c",
-      "name": "kernoid-0.6.0-macos.zip",
-      "url": "https://github.com/kernoid/apps/releases/download/v0.6.0/kernoid-0.6.0-macos.zip",
+      "sha256": "2c2ad580e61750dd2abd25542b563da502a7836438fdce391fb13fa530669c0e",
+      "name": "kernoid-0.10.0-macos.zip",
+      "url": "https://github.com/kernoid/apps/releases/download/v0.10.0/kernoid-0.10.0-macos.zip",
       "platform": "macos"
     },
     {
-      "sha256": "7d0a964d3b1e1bf0c041a0e0bff9c9378be4dfb7eeaf1190ce68b8b7096faa25",
-      "name": "kernoid-0.6.0-windows.zip",
-      "url": "https://github.com/kernoid/apps/releases/download/v0.6.0/kernoid-0.6.0-windows.zip",
+      "sha256": "d4cb5223e066b7d7f8e615e3f37abb3a7d7c8afa61e1fefbd25c577024972972",
+      "name": "kernoid-0.10.0-windows.zip",
+      "url": "https://github.com/kernoid/apps/releases/download/v0.10.0/kernoid-0.10.0-windows.zip",
       "platform": "windows"
     }
   ]
